@@ -1,0 +1,6 @@
+{
+  "name": "纸笺简历",
+  "description": "实时预览的在线简历制作与排版工具，支持多款专业 A4 模板、自定义模块、本地草稿保存与一键导出 PDF。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
